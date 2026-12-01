@@ -34,6 +34,7 @@ CORE_TEAM = {
     "Aniketsy",
     "brisvag",
     "carlosmariorr",
+    "cmalinmayor",
     "Czaki",
     "DragaDoncila",
     "jacopoabramo",
